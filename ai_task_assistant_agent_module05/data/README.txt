@@ -1,0 +1,1 @@
+tasks.json and memory.json are generated locally when the app runs. They are excluded from Git.
